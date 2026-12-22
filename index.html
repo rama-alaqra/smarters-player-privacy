@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Smarters Player</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: radial-gradient(120% 80% at 50% 0%, #1d2a5c 0%, #121a33 45%, #0a0d18 100%) fixed;
+         color: #dfe6f5; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 22px 64px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+  header svg { border-radius: 16px; flex: none; }
+  .app { font-weight: 800; font-size: 22px; color: #fff; letter-spacing: .3px; }
+  .app span { display: block; font-size: 12px; font-weight: 600; letter-spacing: 4px; color: #48c8ff; }
+  h1 { color: #fff; font-size: 32px; margin: 0 0 4px; }
+  h2 { color: #fff; font-size: 21px; margin: 34px 0 8px; padding-top: 18px; border-top: 1px solid rgba(72, 200, 255, .18); }
+  p, li { color: #cdd6ea; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  li::marker { color: #48c8ff; }
+</style>
+</head>
+<body>
+<main>
+<header><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="64" height="64" aria-hidden="true">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="72%">
+      <stop offset="0" stop-color="#1d2a5c"/>
+      <stop offset="0.5" stop-color="#121a33"/>
+      <stop offset="1" stop-color="#0a0d18"/>
+    </radialGradient>
+    <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse">
+      <circle cx="5.5" cy="5.5" r="1.25" fill="#7fd8ff"/>
+    </pattern>
+    <radialGradient id="dotFade" cx="50%" cy="48%" r="50%">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="dotMask"><rect width="512" height="512" fill="url(#dotFade)"/></mask>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#48c8ff"/>
+      <stop offset="0.5" stop-color="#3d7bff"/>
+      <stop offset="1" stop-color="#b05cff"/>
+    </linearGradient>
+    <linearGradient id="paneBack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b05cff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2b1f5c" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="paneMid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d7bff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#6a4cff" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="0.45" stop-color="#9fe3ff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#3d7bff" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="0.35" stop-color="#48c8ff"/>
+      <stop offset="1" stop-color="#b05cff"/>
+    </linearGradient>
+    <radialGradient id="spark" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#9fe9ff"/>
+      <stop offset="1" stop-color="#48c8ff"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <!-- backdrop: navy to charcoal, halftone dots fading out from the centre -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#dots)" mask="url(#dotMask)"/>
+
+  <!-- three stacked glass screens: back (violet), middle (blue), front (frosted glass) -->
+  <g transform="translate(256 262)">
+    <rect x="-95" y="-125" width="226" height="148" rx="28" fill="url(#paneBack)" stroke="#b05cff" stroke-opacity="0.7" stroke-width="3"/>
+    <rect x="-125" y="-95" width="226" height="148" rx="28" fill="url(#paneMid)" stroke="#6f8dff" stroke-opacity="0.8" stroke-width="3"/>
+
+    <!-- glow behind the front screen -->
+    <rect x="-155" y="-65" width="226" height="148" rx="28" fill="url(#neon)" opacity="0.55" filter="url(#glow)"/>
+    <rect x="-155" y="-65" width="226" height="148" rx="28" fill="#0f1733" fill-opacity="0.72"/>
+    <rect x="-155" y="-65" width="226" height="148" rx="28" fill="url(#glass)"/>
+    <rect x="-155" y="-65" width="226" height="148" rx="28" fill="none" stroke="url(#rim)" stroke-width="5"/>
+    <!-- specular highlight along the top edge -->
+    <path d="M -130 -58 H 40" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- the spark in the front screen -->
+    <g transform="translate(-42 9)">
+      <circle r="30" fill="#48c8ff" opacity="0.6" filter="url(#softGlow)"/>
+      <path d="M 0 -44 C 5 -12 12 -5 44 0 C 12 5 5 12 0 44 C -5 12 -12 5 -44 0 C -12 -5 -5 -12 0 -44 Z" fill="url(#spark)"/>
+    </g>
+    <!-- a stand under the front screen -->
+    <path d="M -82 102 H 0" stroke="url(#neon)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>
+<div class="app">Smarters<span>PLAYER</span></div></header>
+<h1>Privacy Policy</h1>
+<p>Last updated: 22 December 2026</p>
+<p>Smarters Player ("the app") is a media player. It comes with no channels, films or series of its own: it plays the playlists and accounts that you add. This policy explains what the app keeps on your device and what it sends, and to whom.</p>
+<h2>In short</h2>
+<ul>
+  <li>The app has no server of its own and no user accounts. We never receive your data.</li>
+  <li>There are no ads, no analytics and no tracking in the app.</li>
+  <li>What you enter stays on your device, and is sent only to the services needed to do what you ask.</li>
+</ul>
+<h2>What the app keeps on your device</h2>
+<ul>
+  <li>The playlists you add: their names and links, and for Xtream accounts the server address, username and password.</li>
+  <li>The channels, films and series it downloaded from them, so they open quickly next time.</li>
+  <li>Your favourites, where you stopped in films and episodes, and your settings, such as TV Guide choices and subtitle languages.</li>
+  <li>Profiles, if you add them: each one's name and colour. Each profile keeps its own favourites, recent channels, watch progress, language and look. Playlists, the parental control PIN and the OpenSubtitles sign-in are shared by all profiles on the device. Profiles have no password: anyone who can use the device can open any profile.</li>
+  <li>Your parental control PIN, kept only as a salted hash, and which categories are locked.</li>
+  <li>If you sign in to OpenSubtitles: your username and a sign-in token. Your OpenSubtitles password is not kept.</li>
+  <li>A device ID, in the format of a MAC address, and a device key. The app makes them up at random the first time it opens; they are not read from your device. They are only shown to you, in Settings, and are not sent anywhere. You can replace them in Settings &gt; Device.</li>
+</ul>
+<p>This is kept in the app's own storage on your device and is not sent to us. The app does not encrypt it, so anyone who can use your device can use your playlists.</p>
+<h2>What the app sends, and to whom</h2>
+<ul>
+  <li>Your playlist provider: the app connects to the server in your playlist or Xtream account to load channels, films, series, the TV guide, catch-up and the streams themselves. It sends your login to that server, as every player does. Your provider's own privacy policy applies.</li>
+  <li>TV guide sources: guide files named in your playlist, and extra guides you turn on in Settings (such as epgshare01 for beIN Sports), are downloaded from their sites.</li>
+  <li>OpenSubtitles.com, only when you use Online subtitles: the title or TMDB number of the film or episode, its year, season and episode, and the languages you chose. To download a subtitle, also your sign-in token. The OpenSubtitles privacy policy applies.</li>
+  <li>YouTube, only when you open a trailer.</li>
+  <li>Channel logos and posters are loaded from the addresses your provider gives.</li>
+</ul>
+<p>Like any connection on the internet, each of these services can see your device's IP address.</p>
+<h2>What the app does not do</h2>
+<ul>
+  <li>It does not sell or share your data. We never receive it.</li>
+  <li>It has no advertising, analytics, crash reports or tracking.</li>
+  <li>It does not read your device's real MAC address or any other identifier of the device itself.</li>
+</ul>
+<h2>Deleting your data</h2>
+<ul>
+  <li>Delete a playlist in Playlists to remove it, its login and what was downloaded from it.</li>
+  <li>Delete a profile under Who's watching? &gt; Manage profiles to remove its favourites, recent channels, watch progress and settings.</li>
+  <li>Sign out of OpenSubtitles in Settings, under Subtitles.</li>
+  <li>Uninstalling the app, or clearing its data in your device's settings, removes everything it kept.</li>
+</ul>
+<h2>Children</h2>
+<p>The app collects no data from anyone, children included. Parental control lets you lock categories behind a PIN.</p>
+<h2>Content</h2>
+<p>The app does not provide or sell any content. You are responsible for having the right to watch what your playlists contain.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version comes with an app update, with a new date at the top.</p>
+<h2>Contact</h2>
+<p>For questions about privacy, use the developer contact on the app's page in your device's app store.</p>
+</main>
+</body>
+</html>
